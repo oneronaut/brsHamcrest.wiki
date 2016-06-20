@@ -1,3 +1,5 @@
+### [brsHamcrest_TypeMatchers.brs](https://github.com/imbenjamin/brsHamcrest/blob/master/source/brsHamcrest_Matchers/brsHamcrest_TypeMatchers.brs)
+
 #### aArray ()
 Matcher to test the type is an Array
 
