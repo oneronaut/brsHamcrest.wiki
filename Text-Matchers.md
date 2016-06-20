@@ -1,3 +1,5 @@
+### [brsHamcrest_TextMatchers.brs](https://github.com/imbenjamin/brsHamcrest/blob/master/source/brsHamcrest_Matchers/brsHamcrest_TextMatchers.brs)
+
 #### containsString (value as String)
 Matcher to test a value contains a given String
 
