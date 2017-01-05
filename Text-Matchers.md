@@ -3,30 +3,37 @@
 #### containsString (value as String)
 Matcher to test a value contains a given String
 
-    assertThat(foo, containsString(bar))
+    assertThat("foobar", containsString("foo"))    '= True
+    assertThat("foobar", containsString("abc"))    '= False
 
 #### containsStrings (arrayOfStrings as Object)
 Matcher to test a value contains all strings in a given array
 
-    assertThat(foo, containsStrings(["string1", "string2", ...]))
+    assertThat("foobar", containsStrings(["foo", "bar"]))    '= True
+    assertThat("foobar", containsStrings(["foo", "abc"]))    '= False
 
 #### containsStringsInOrder (arrayOfStrings as Object)
 Matcher to test a value contains all strings in a given array in the order given in the array
 
-    assertThat(foo, containsStringsInOrder(["string1", "string2", ...]))
+    assertThat("foobar", containsStringsInOrder(["foo", "bar"]))    '= True
+    assertThat("foobar", containsStringsInOrder(["bar", "foo"]))    '= False
 
 #### startsWithString (value as String)
 Matcher to test a value starts with the given string
 
-    assertThat(foo, startsWithString("bar"))
+    assertThat("foobar", startsWithString("foo"))    '= True
+    assertThat("foobar", startsWithString("bar"))    '= False
 
 #### endsWithString (value as String)
 Matcher to test a value ends with the given string
 
-    assertThat(foo, endsWithString("bar"))
+    assertThat("foobar", endsWithString("bar"))    '= True
+    assertThat("foobar", endsWithString("foo"))    '= False
 
 #### anEmptyString ()
 Matcher to test a value is empty (whitespace counts as empty)
 
-    assertThat(foo, is(anEmptyString()))
+    assertThat("", is(anEmptyString()))       '= True
+    assertThat("   ", is(anEmptyString()))    '= True
+    assertThat("foobar", is(anEmptyString())) '= False
 
