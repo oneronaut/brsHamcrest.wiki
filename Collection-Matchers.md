@@ -3,19 +3,23 @@
 #### anEmptyCollection ()
 Matcher to test the given collection contains zero elements
 
-    assertThat(foo, is(anEmptyCollection()))
+    assertThat([], is(anEmptyCollection()))              '= True
+    assertThat({foo: "bar"}, is(anEmptyCollection()))    '= False
 
 #### containsKeys (keyArray as Object)
 Matcher to test the given collection contains the given keys
 
-    assertThat(foo, containsKeys([key1, key2, ...]))
+    assertThat({foo: "foo", bar: "bar"}, containsKeys(["foo", "bar"]))    '= True
+    assertThat({foo: "foo"}, containsKeys(["foo", "bar"]))                '= False
 
 #### containsKeyValuePairs (keyValuePairs as Object)
 Matcher to test the given collection contains the all of the key-value pairs in the given roAssociativeArray
 
-    assertThat(foo, containsKeyValuePairs({key1: value1, key2: value2, ...}))
+    assertThat({foo: "foo", bar: "bar"}, containsKeyValuePairs({foo: "foo", bar: "bar"}))    '= True
+    assertThat({foo: "foo"}, containsKeyValuePairs({foo: "foo", bar: "bar"}))                '= False
 
 #### inCollection (collection as Object)
 Matcher to test a value is in a given collection
 
-    assertThat(foo, is(inCollection(bar)))
+    assertThat("foo", is(inCollection(["foo", "bar"])))       '= True
+    assertThat("foobar", is(inCollection(["foo", "bar"])))    '= False
