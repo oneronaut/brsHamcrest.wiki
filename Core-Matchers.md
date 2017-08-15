@@ -1,16 +1,20 @@
 ### [brsHamcrest_CoreMatchers.brs](https://github.com/imbenjamin/brsHamcrest/blob/master/source/brsHamcrest_Matchers/brsHamcrest_CoreMatchers.brs)
 
 #### is (Matcher as Object)
-Decorates another Matcher, retaining its behaviour, but allowing tests to be slightly more expressive.
+Decorates another Matcher, retaining its behaviour, but allowing tests to be slightly more expressive. If an array of Matchers is passed in, this acts as a shortcut to `allOf()`.
 
-    assertThat("foobar", is(aString()))    '= True
-    assertThat(5, is(aString()))           '= False
+    assertThat("foobar", is(aString()))                               '= True
+    assertThat(5, is(aString()))                                      '= False
+    assertThat("foobar", is([aString(), startsWithString("foo")]))    '= True
+    assertThat("foobar", is([aString(), startsWithString("abc")]))    '= False
 
 #### isNot (matcher as Object) as Object
-Creates a matcher that wraps an existing matcher, but inverts the logic by which it will match.
+Creates a matcher that wraps an existing matcher, but inverts the logic by which it will match. If an array of Matchers is passed in, this acts as a shortcut to `noneOf()`.
 
-    assertThat(5, isNot(aString()))           '= True
-    assertThat("foobar", isNot(aString()))    '= False
+    assertThat(5, isNot(aString()))                          '= True
+    assertThat("foobar", isNot(aString()))                   '= False
+    assertThat("foobar", isNot([aNumber(), aFunction()]))    '= True
+    assertThat("foobar", isNot([aString(), anInteger()]))    '= False
 
 #### allOf (arrayOfMatchers as Object)
 Creates a matcher that checks against array of matchers, only passing if all matchers are positive. The equivalent of joining Matchers with AND operators.
