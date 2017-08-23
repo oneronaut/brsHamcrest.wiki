@@ -1,4 +1,4 @@
 ### Releases
-Current: [`v0.2-alpha` (pre-release)](https://github.com/imbenjamin/brsHamcrest/releases/v0.2-alpha)
+Current: [`v1.0`](https://github.com/imbenjamin/brsHamcrest/releases/v1.0)
 
-Next: [`v1.0`](https://github.com/imbenjamin/brsHamcrest/milestone/1)
+Next: [`v1.1`](https://github.com/imbenjamin/brsHamcrest/milestone/2)
