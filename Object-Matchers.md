@@ -1,5 +1,4 @@
-### [develop // brsHamcrest_ObjectMatchers.brs](https://github.com/imbenjamin/brsHamcrest/blob/develop/source/brsHamcrest_Matchers/brsHamcrest_ObjectMatchers.brs)
-###### Available from `v1.0` ([planned release - see milestone](https://github.com/imbenjamin/brsHamcrest/milestone/1))
+### [brsHamcrest_ObjectMatchers.brs](https://github.com/imbenjamin/brsHamcrest/blob/master/source/brsHamcrest_Matchers/brsHamcrest_ObjectMatchers.brs)
 
 #### SameObjectAs (value as Object)
 Matcher to test that two references are using the same object instance
