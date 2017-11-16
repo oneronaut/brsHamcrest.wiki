@@ -1,5 +1,5 @@
-### Releases
-Current: [`v1.0`](https://github.com/imbenjamin/brsHamcrest/releases/v1.0)
-
-Next: [`v1.1`](https://github.com/imbenjamin/brsHamcrest/milestone/2)
-###### [Release History](https://github.com/imbenjamin/brsHamcrest/releases)
+### Contributing Documents
+* [README.md](https://github.com/imbenjamin/brsHamcrest/blob/master/README.md)
+* [CONTRIBUTING.md](https://github.com/imbenjamin/brsHamcrest/blob/master/CONTRIBUTING.md)
+* [CODE_OF_CONDUCT.md](https://github.com/imbenjamin/brsHamcrest/blob/master/CODE_OF_CONDUCT.md)
+* [LICENSE.md](https://github.com/imbenjamin/brsHamcrest/blob/master/LICENSE.md)
